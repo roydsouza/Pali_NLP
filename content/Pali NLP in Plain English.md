@@ -77,12 +77,12 @@ What this project adds is the glue: the engine that joins them, the study pages,
 
 ## 🧭 5. A study session, step by step
 
-1. **Pick a sutta** from a study cluster ↗ (Meditation, Dependent Origination, Not-self, the Six Senses), or ask an AI assistant: *"study MN 62"*.
+1. **Pick a sutta** from a [study cluster ↗](https://roydsouza.github.io/Tipitaka/study/Clusters/Study-Clusters) (Meditation, Dependent Origination, Not-self, the Six Senses), or ask an AI assistant: *"study MN 62"*.
 2. **Read the Pāli line first.** Then peek at Sujato's English beneath it.
 3. **Stuck on a word?** Open **Words** under the line, or select the word and press **Ctrl-Cmd-D** for DPD in Apple Dictionary.
 4. **Puzzled by the grammar?** Open **Grammar** and **Notes** where the line has them: hand-written explanations, checked by Minerva.
 5. **Still puzzled?** Ask an AI assistant: *"why is lokasmiṃ in that form?"* She answers from the dictionary and the text, with citations.
-6. **Know a word now?** Add it to Known Words ↗; next time the page is made, it stops explaining that word.
+6. **Know a word now?** Add it to [Known Words ↗](https://roydsouza.github.io/Tipitaka/study/Known-Words); next time the page is made, it stops explaining that word.
 
 
 ## 🔬 6. What about AI translation?
@@ -97,7 +97,7 @@ Large language models can now produce passable Pāli-to-English translations, an
 
 | You want… | Read |
 |---|---|
-| 🙋 **To start reading** | Your Part → the MN 118 study page ↗ |
+| 🙋 **To start reading** | Your Part → the [MN 118 study page ↗](https://roydsouza.github.io/Tipitaka/study/MN-118/MN-118-Study) |
 | 🧰 **To see what tools already exist** | [[Pali NLP Tools]] |
 | 🔬 **The science** | [[Research in Pali NLP]] |
 | 🎨 **How it should look and feel** | [[Product]] → [[UX and Surfaces]] |

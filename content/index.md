@@ -13,7 +13,7 @@ updated: 2026-12-02
 
 **What this is:** a project to help Roy **learn Pāli and read the Tipiṭaka closely**. It splits the sound-merged words (sandhi), names every word's dictionary form and grammar, lays Bhante Sujato's English beside each Pāli line, finds every other place a word occurs, and tutors on demand, always with citations and never from guesswork.
 
-**This vault is where you understand and track the project.** The reading itself happens in the **Tipitaka vault**. The code lives in the public **[pali-nlp repository](https://github.com/roydsouza/pali-nlp)**.
+**This vault is where you understand and track the project.** The reading itself happens in the **[Tipitaka vault](https://roydsouza.github.io/Tipitaka/)**. The code lives in the public **[pali-nlp repository](https://github.com/roydsouza/pali-nlp)**.
 
 > [!tip] 🌱 New here? Start with **[[Pali NLP in Plain English]]**
 > What NLP is, why Pāli needs it, what it gives you, and how a study session works, in a ten-minute read.

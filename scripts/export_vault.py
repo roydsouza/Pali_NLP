@@ -35,6 +35,21 @@ FORBIDDEN = [r"obsidian://", r"\[\[(Inbox|About This Vault|README|Status|Progres
              r"\bSibyls?\b", r"\bSirens?\b", r"Megha", r"Memories", r"\bTika\b"]
 
 
+# Links into vaults that have public sites become links to those sites.
+PUBLISHED = {
+    "Armageddon": "https://roydsouza.github.io/armageddon/",
+    "Biology": "https://roydsouza.github.io/biology/",
+    "Buddhism": "https://roydsouza.github.io/Buddhism/",
+    "Collatz": "https://roydsouza.github.io/collatz/",
+    "DeFi": "https://roydsouza.github.io/DeFi/",
+    "Gardening": "https://roydsouza.github.io/gardening/",
+    "Pali NLP": "https://roydsouza.github.io/Pali_NLP/",
+    "Recursive Self-Improvement": "https://roydsouza.github.io/Recursive_Self-Improvement/",
+    "Tipitaka": "https://roydsouza.github.io/Tipitaka/",
+}
+# Pages in those sites that turned out not to be published (checked after each build): plain text instead.
+UNPUBLISHED_LINKS: set[str] = set()
+
 # Exact edits to the exported home page, after the link clean-up: remove the
 # pointers to the private tracking pages. Each must apply exactly once.
 HUB_EDITS = [
@@ -52,6 +67,31 @@ PAGE_EDITS = [
 ]
 # "Start here" table rows naming a private page are dropped.
 PRIVATE_ROW = re.compile(r"^\| \S+ \*\*(Your Part|Status|Decisions|Progress Log|About This Vault)\*\* \|.*\n", re.M)
+
+
+def sibling_has(base: str, page: str) -> bool:
+    """For a site built from a sibling repo here, check the page was exported; other sites are trusted."""
+    site = base.rstrip("/").rsplit("/", 1)[-1]
+    content = REPO.parent / site / "content"
+    if not content.is_dir():
+        return True
+    return (content / f"{page}.md").is_file()
+
+
+def published_link(m: re.Match) -> str:
+    """[label](obsidian://open?vault=V&file=F) into a published vault -> its public page."""
+    from urllib.parse import parse_qs, unquote
+    q = parse_qs(m.group(2))
+    vault, page = q.get("vault", [""])[0], q.get("file", [""])[0]
+    base = PUBLISHED.get(vault)
+    if not base:
+        return m.group(0)
+    if page == vault or not page:
+        return f"[{m.group(1)}]({base})"
+    slug = "/".join(part.replace(" ", "-") for part in unquote(page).split("/"))
+    if f"{base}{slug}" in UNPUBLISHED_LINKS or not sibling_has(base, unquote(page)):
+        return m.group(1)
+    return f"[{m.group(1)}]({base}{slug})"
 
 
 def excluded(rel: Path) -> bool:
@@ -73,7 +113,9 @@ def unlink_missing(text: str, names: set[str]) -> str:
 def transform(text: str) -> str:
     # Directory breadcrumb (vault navigation only).
     text = re.sub(r"^📚 \[Directory ↗\]\(obsidian://[^)]*\) › [^\n]*\n\n?", "", text, flags=re.M)
-    # obsidian:// links -> their label.
+    # Links into published vaults -> their public pages.
+    text = re.sub(r"\[([^\]]+)\]\(obsidian://open\?([^)]*)\)", published_link, text)
+    # Other obsidian:// links -> their label.
     text = re.sub(r"\[([^\]]+)\]\(obsidian://[^)]*\)", r"\1", text)
     # Links to unpublished pages -> their label (or page name).
     pages = "|".join(map(re.escape, EXCLUDED_PAGES))
