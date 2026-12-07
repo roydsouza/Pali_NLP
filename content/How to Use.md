@@ -11,4 +11,4 @@ updated: 2026-10-29
 
 # 📖 How to Use
 
-*Nothing to use yet. This guide is written when the first study pages and the tutor work (Phase 2 in [[Status]]). Until then, [[How It Will Work]] describes what's coming.*
+*Nothing to use yet. This guide is written when the first study pages and the tutor work (Phase 2 in Status). Until then, [[How It Will Work]] describes what's coming.*

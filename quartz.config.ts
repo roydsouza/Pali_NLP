@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     analytics: null,
     locale: "en-US",
     baseUrl: "roydsouza.github.io/Pali_NLP",
-    ignorePatterns: ["private", "templates", ".obsidian", "Incoming", "Inbox.md", "About This Vault.md", "README.md"],
+    ignorePatterns: ["private", "templates", ".obsidian", "Incoming", "Inbox.md", "About This Vault.md", "README.md", "Status.md", "Progress Log.md", "Decisions.md", "Your Part.md"],
     defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",

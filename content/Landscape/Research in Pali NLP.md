@@ -40,7 +40,7 @@ flowchart TB
 | **Pāli Sandhi: a computational approach** (Basapur, Shivani V, Nair) | 2019 | A rule-based grammar for Pāli sandhi, presented at the Sanskrit Computational Linguistics Symposium[4] | 🔵 peer-reviewed | Rules but no released tool. Useful for edge cases and tests. |
 | **Sanskrit word segmentation with neural networks** (Hellwig, Nehrdich) | 2018 | Models that "tokenize Sanskrit by jointly splitting compounds and resolving phonetic merges (Sandhi)", learning "solely on parallel versions of raw and segmented text"[3] | 🔵 peer-reviewed (EMNLP) | Shows that segmented text alone can train a splitter. BuddhaNexus's segmented Pāli canon could be that text. |
 
-**Where we stand (🔮):** DPD's built-in splitter already covers most forms, so this project wraps it and adds a filter and a scorer rather than training a model ([[Design]]). The open question is the words where DPD offers several splits (23 of the 126 split-bearing words in the three pilot suttas; see [[Progress Log]]); that's where a learned ranker could help.
+**Where we stand (🔮):** DPD's built-in splitter already covers most forms, so this project wraps it and adds a filter and a scorer rather than training a model ([[Design]]). The open question is the words where DPD offers several splits (23 of the 126 split-bearing words in the three pilot suttas; see Progress Log); that's where a learned ranker could help.
 
 ## 🔤 2. Tokenizers and language models for Pāli
 
@@ -69,7 +69,7 @@ Dharmamitra's predecessor BuddhaNexus mapped parallel passages across the canon 
 
 | Gap | Why it's open | Our plan |
 |---|---|---|
-| Choosing the right split and parse *in context* | Dictionaries list readings; nothing ranks them for Pāli | The Phase 1 ranker, scored on the gold passages ([[Status]]) |
+| Choosing the right split and parse *in context* | Dictionaries list readings; nothing ranks them for Pāli | The Phase 1 ranker, scored on the gold passages (Status) |
 | Commentary ↔ sutta alignment | No tool or paper | [[Plan]] B5 |
 | Benchmarks for commentary translation | PaliBench covers suttas only | Our MN 118 sub-commentary pilot could become one |
 | A tutor that refuses to guess | Chatbots answer from memory | The `pali` CLI's "not found" contract ([[Design]]) |

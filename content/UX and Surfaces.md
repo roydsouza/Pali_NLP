@@ -23,7 +23,7 @@ updated: 2026-12-02
 | 🧠 Mark a word known | several a session | edit Known Words, then ask for a regenerate | 🟡 medium. Two steps and an AI assistant, for a one-click job |
 | 🎚️ Switch reading mode (Pāli only · hints · full) | per sutta | ask an AI assistant to regenerate | 🟡 medium. Should be a toggle |
 | 🔍 "Where else does this occur?" | often, once it exists | not built | 🔴 needs live queries; a static page can't run them |
-| 🃏 Daily cards | daily | not built | depends on your answer in [[Your Part]] |
+| 🃏 Daily cards | daily | not built | depends on your answer in Your Part |
 | ✍️ Translate a sub-commentary line | the end goal | not built | 🔴 line-by-line editing with tools beside each line; Markdown tables are awkward for this |
 
 ## 🧩 2. The options
@@ -66,13 +66,13 @@ flowchart LR
 
 ## 🧪 5. How we'll decide (the Phase 3 test)
 
-1. **Build the engine** ([[Status]] Phase 2): fix the 3 failing tests → wrap and score the splitter → `pali.db` → the `pali` command.
+1. **Build the engine** (Status Phase 2): fix the 3 failing tests → wrap and score the splitter → `pali.db` → the `pali` command.
 2. **Two prototypes, one text:** the first section of the MN 118 sub-commentary, in B (plugin side panel) and C (local web page). Each about a week of work, no polish.
 3. **You use both** for one session each, and answer: Which felt like reading? Which felt like translating? Which would you open tomorrow?
 4. **Keep the winner, delete the other.** Obsidian (A) stays the home for reading either way.
 
 ## ❓ 6. Your call
 
-Agree with "engine first, prototype at Phase 3"? It's item 5 in the [[Your Part]] decision queue.
+Agree with "engine first, prototype at Phase 3"? It's item 5 in the Your Part decision queue.
 
-Related: [[Product]] · [[Design]] · [[Your Part]] · [[Pali NLP Tools]] · [[Decisions]]
+Related: [[Product]] · [[Design]] · Your Part · [[Pali NLP Tools]] · Decisions

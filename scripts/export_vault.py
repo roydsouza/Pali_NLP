@@ -4,7 +4,8 @@
 Usage: python3 scripts/export_vault.py [VAULT_DIR]
 
 Everything is published except the vault's working files (its inbox, its drop
-folder, its page for the AI assistants, the private repo's README). On the way
+folder, its page for the AI assistants, the private repo's README) and
+the project-tracking pages (Status, Progress Log, Decisions, Your Part). On the way
 out: the dashboard becomes the home page, the Directory breadcrumb is dropped,
 obsidian:// links become plain text, and the Conclave's internal words for its
 assistants become "AI assistant". The script refuses to publish if anything
@@ -25,11 +26,32 @@ CONTENT = REPO / "content"
 PUBLIC_ABOUT = REPO / "site" / "About.md"
 
 EXCLUDE_NAMES = {".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store",
-                 "Incoming", "Inbox.md", "About This Vault.md", "README.md"}
-EXCLUDED_PAGES = ("Inbox", "About This Vault", "README")
+                 "Incoming", "Inbox.md", "About This Vault.md", "README.md",
+                 # Tracking pages stay private (Roy, 2026-12-06).
+                 "Status.md", "Progress Log.md", "Decisions.md", "Your Part.md"}
+EXCLUDED_PAGES = ("Inbox", "About This Vault", "README", "Status", "Progress Log", "Decisions", "Your Part")
 
-FORBIDDEN = [r"obsidian://", r"\[\[(Inbox|About This Vault|README)\b", r"Incoming/", r"/Users/[A-Za-z]",
+FORBIDDEN = [r"obsidian://", r"\[\[(Inbox|About This Vault|README|Status|Progress Log|Decisions|Your Part)(\]|\||#)", r"Incoming/", r"/Users/[A-Za-z]",
              r"\bSibyls?\b", r"\bSirens?\b", r"Megha", r"Memories", r"\bTika\b"]
+
+
+# Exact edits to the exported home page, after the link clean-up: remove the
+# pointers to the private tracking pages. Each must apply exactly once.
+HUB_EDITS = [
+    (" Then **Your Part**: what's ready, what to do, and what's waiting on you.", ""),
+    ("> **Waiting on you:** the MN 118 verdict and four product choices → **Your Part** · Is Obsidian enough? → **[[UX and Surfaces]]**\n"
+     "> → **Status** for the full checklist · **Progress Log** for what happened when\n",
+     "> **Is Obsidian enough?** → **[[UX and Surfaces]]**\n"),
+    ("plus Your Part and [[UX and Surfaces]]. Status and Plan brought up to date.",
+     "plus [[UX and Surfaces]]. Plan brought up to date."),
+]
+# Exact edits to other exported pages: (vault path, old, new). Each must apply exactly once.
+PAGE_EDITS = [
+    ("Pali NLP in Plain English.md", "→ The full list of what you need and what's waiting on you: **Your Part**\n", ""),
+    ("Pali NLP in Plain English.md", "| [[Design]] → Status |", "| [[Design]] |"),
+]
+# "Start here" table rows naming a private page are dropped.
+PRIVATE_ROW = re.compile(r"^\| \S+ \*\*(Your Part|Status|Decisions|Progress Log|About This Vault)\*\* \|.*\n", re.M)
 
 
 def excluded(rel: Path) -> bool:
@@ -86,8 +108,21 @@ def main() -> int:
         dst = CONTENT / ("index.md" if rel == Path(f"{HUB}.md") else rel)
         dst.parent.mkdir(parents=True, exist_ok=True)
         if src.suffix == ".md":
-            text = transform(src.read_text(encoding="utf-8"))
-            dst.write_text(unlink_missing(text, names), encoding="utf-8")
+            text = unlink_missing(transform(src.read_text(encoding="utf-8")), names)
+            if rel == Path(f"{HUB}.md"):
+                for a, b in HUB_EDITS:
+                    if text.count(a) != 1:
+                        sys.exit(f"home-page edit no longer matches, update the script: {a[:60]!r}")
+                    text = text.replace(a, b)
+                text, n = PRIVATE_ROW.subn("", text)
+                if n != 5:
+                    sys.exit(f"expected 5 private rows on the home page, found {n}; update the script")
+            for path, a, b in PAGE_EDITS:
+                if rel == Path(path):
+                    if text.count(a) != 1:
+                        sys.exit(f"edit to {path} no longer matches, update the script: {a[:60]!r}")
+                    text = text.replace(a, b)
+            dst.write_text(text, encoding="utf-8")
         else:
             shutil.copy2(src, dst)
         copied += 1

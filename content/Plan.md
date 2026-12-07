@@ -20,7 +20,7 @@ updated: 2026-12-02
 ### A · Learning Pāli (Roy) — first
 | # | Step | Who | Done when |
 |---|---|---|---|
-| A1 ◐ | Roy reads the MN 118 study page and says what helps and what doesn't | Roy | His verdict is in [[Decisions]] (*partly, 11-27 evening; the seven questions are on [[Your Part]]*) |
+| A1 ◐ | Roy reads the MN 118 study page and says what helps and what doesn't | Roy | His verdict is in Decisions (*partly, 11-27 evening; the seven questions are on Your Part*) |
 | A2 ✅ | Review and merge the `pali-study` code (branch `study-v0`) | Minerva, Lilith review; Galena merges; Nemesis owns it after | On `main`, tests pass |
 | A3 ✅ | A course spine: a survey of freely usable Pāli courses and grammars, then one recommended sequence keyed to the Tipitaka vault's tutorials and graded reader | Athena surveys; Minerva checks licences; Roy picks | A **Pāli Course** page in Tipitaka |
 | A4 | Flashcards from what Roy actually reads: words from his study pages not yet in Known Words, spaced repetition | Nemesis | Roy reviews cards daily from one command |
@@ -62,7 +62,7 @@ After each import, **Samira audits it** (links, breadcrumbs, front matter) and t
 |---|---|
 | **Roy** | Reads, judges, decides; the translator of record |
 | **Nemesis** | Builds and owns the engine, `pali.db`, flashcards, tutor; caretaker of this vault |
-| **Galena** | Coordinates; pins sources; merges after review; imports (C); reports in [[Status]] |
+| **Galena** | Coordinates; pins sources; merges after review; imports (C); reports in Status |
 | **Minerva** | Code correctness, grammar, sources and licences |
 | **Lilith** | Attacks the code and the parser; error-hunts translations |
 | **Serenity** | README, docs, diagrams, banners |
@@ -74,7 +74,7 @@ After each import, **Samira audits it** (links, breadcrumbs, front matter) and t
 > [!abstract] Where we are
 > Track A ran ahead: 36 study pages with Grammar and Notes, four clusters, the grammar section. Track B (the engine) hasn't moved since the gold fixtures. The next two weeks rebalance toward B.
 
-1. **Roy:** the decision queue on [[Your Part]], starting with the MN 118 verdict.
+1. **Roy:** the decision queue on Your Part, starting with the MN 118 verdict.
 2. **Nemesis:** fix the 3 failing tests → wrap and score the DPD splitter (B3) → `pali.db` (B2) → the `pali` command with JSON output (A5), per [[UX and Surfaces]].
 3. **Nemesis:** a [[Design]] revision covering what's real now: notes files, commentary pages, clusters, the engine's JSON contract.
 4. **Galena:** report progress here at the 12-04 model-routing review (below, kept for the record).

@@ -99,4 +99,4 @@ Read the opening and the first tetrad (the first four steps of breathing), about
 6. **Known Words:** did you add any? Was it easy?
 7. **Overall:** keep this format and improve it, or change it substantially?
 
-Tell any AI assistant; it goes into [[Decisions]].
+Tell any AI assistant; it goes into Decisions.

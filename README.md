@@ -6,7 +6,7 @@ The public, read-only notebook of the Pali NLP project: tools for learning Pāli
 
 ## How the site is made
 
-- `content/` is an export of a private Obsidian notebook. Don't edit it by hand: run `python3 scripts/export_vault.py`, which copies the notebook, leaves out its working files, turns links to unpublished notes into plain text, and refuses to export if any private reference slips through.
+- `content/` is an export of a private Obsidian notebook. Don't edit it by hand: run `python3 scripts/export_vault.py`, which copies the notebook, leaves out its working files and the project-tracking pages, turns links to unpublished notes into plain text, and refuses to export if any private reference slips through.
 - `site/About.md` is the public About page.
 - Built with [Quartz](https://quartz.jzhao.xyz/) v4.5.2 (MIT; see `LICENSE.txt`). Every push to `main` rebuilds and deploys through GitHub Actions.
 

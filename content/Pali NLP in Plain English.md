@@ -69,7 +69,7 @@ flowchart LR
 ```
 
 The raw materials already exist, built by others with great care:
-- **The Digital Pāḷi Dictionary (DPD)**, "a freely-available, non-commercial project, providing high-quality Pāḷi dictionary lookup in multiple formats",[1] which also ships sandhi splits for hundreds of thousands of forms (our locally pinned copy is tracked on [[Status]]).
+- **The Digital Pāḷi Dictionary (DPD)**, "a freely-available, non-commercial project, providing high-quality Pāḷi dictionary lookup in multiple formats",[1] which also ships sandhi splits for hundreds of thousands of forms (our locally pinned copy is tracked on Status).
 - **SuttaCentral's bilara-data**, which "contains the published and unpublished translations, root texts, and other data" behind SuttaCentral,[2] keyed line by line, so each Pāli line has its English partner.
 - **The Chaṭṭha Saṅgāyana (CSCD) edition** of the whole canon with its commentaries, kept locally.
 
@@ -84,7 +84,6 @@ What this project adds is the glue: the engine that joins them, the study pages,
 5. **Still puzzled?** Ask an AI assistant: *"why is lokasmiṃ in that form?"* She answers from the dictionary and the text, with citations.
 6. **Know a word now?** Add it to Known Words ↗; next time the page is made, it stops explaining that word.
 
-→ The full list of what you need and what's waiting on you: **[[Your Part]]**
 
 ## 🔬 6. What about AI translation?
 
@@ -98,11 +97,11 @@ Large language models can now produce passable Pāli-to-English translations, an
 
 | You want… | Read |
 |---|---|
-| 🙋 **To start reading** | [[Your Part]] → the MN 118 study page ↗ |
+| 🙋 **To start reading** | Your Part → the MN 118 study page ↗ |
 | 🧰 **To see what tools already exist** | [[Pali NLP Tools]] |
 | 🔬 **The science** | [[Research in Pali NLP]] |
 | 🎨 **How it should look and feel** | [[Product]] → [[UX and Surfaces]] |
-| 🏗️ **How it's built** | [[Design]] → [[Status]] |
+| 🏗️ **How it's built** | [[Design]] |
 
 ## Sources
 

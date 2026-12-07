@@ -58,7 +58,7 @@ flowchart LR
   USE --> BUILD
 ```
 
-**The principle:** extend, don't rebuild (Roy, 2026-10-29, [[Decisions]]). We build only what nobody has: the context-aware choice between readings, study pages tuned to *your* Known Words, the commentary-to-sutta aligner, and a tutor that cites or says "not found".
+**The principle:** extend, don't rebuild (Roy, 2026-10-29, Decisions). We build only what nobody has: the context-aware choice between readings, study pages tuned to *your* Known Words, the commentary-to-sutta aligner, and a tutor that cites or says "not found".
 
 ## 📡 How this page stays current
 
