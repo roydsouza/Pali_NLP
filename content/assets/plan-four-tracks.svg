@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050511"/>
+      <stop offset="55%" stop-color="#10182f"/>
+      <stop offset="100%" stop-color="#050511"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050511" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="520" rx="16" fill="url(#glow)"/>
+  <rect x="2" y="2" width="1196" height="516" rx="14" fill="none" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="2"/>
+
+  <rect x="36" y="24" width="240" height="28" rx="6" fill="#0b1528" stroke="#fbbf24" stroke-width="1.3"/>
+  <circle cx="52" cy="38" r="4.5" fill="#fbbf24"/>
+  <text x="66" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.5">PALI NLP · FOUR TRACKS</text>
+
+  <text x="36" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="900" fill="#f8fafc">From Learning Pāli to Translating the Untranslated</text>
+  <text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#94a3b8">Pāli learning comes first (Track A). Texts (C) and NLP tools (B) serve A and converge on joint translation (D).</text>
+
+  <!-- Track C: Bottom-left foundation -->
+  <rect x="36" y="310" width="340" height="150" rx="12" fill="#0b1528" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="56" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800" fill="#38bdf8">C · Texts in Place (CSCD)</text>
+  <text x="56" y="368" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">C1 Pin CSCD locally (~/.local/share)</text>
+  <text x="56" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">C2–C3 DN, MN, SN, AN commentaries</text>
+  <text x="56" y="412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">C4–C5 Vinaya &amp; Abhidhamma</text>
+  <text x="56" y="438" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Samira audits imports &amp; counts</text>
+
+  <!-- Track B: Top-middle -->
+  <rect x="430" y="140" width="340" height="150" rx="12" fill="#0b1528" stroke="#a855f7" stroke-width="1.8"/>
+  <text x="450" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800" fill="#e9d5ff">B · NLP Tools (alongside A)</text>
+  <text x="450" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">B1–B2 Design + pinned pali.db</text>
+  <text x="450" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">B3 Sandhi pilot (MN 10, 118, SN 56.11)</text>
+  <text x="450" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">B4–B5 Concordance &amp; lemma aligner</text>
+  <text x="450" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">B6 README, dev docs &amp; plan diagram</text>
+
+  <!-- Track A: Top-left (Priority 1) -->
+  <rect x="36" y="140" width="340" height="150" rx="12" fill="#071a15" stroke="#34d399" stroke-width="2"/>
+  <text x="56" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800" fill="#34d399">A · Learning Pāli (Roy) — First</text>
+  <text x="56" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">A1–A2 MN 118 study + pali-study merge</text>
+  <text x="56" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">A3 Course spine (Tipitaka graded path)</text>
+  <text x="56" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">A4–A5 Known Words SRS + pali tutor CLI</text>
+  <text x="56" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">A6 Weekly rhythm: 1 sutta / week</text>
+
+  <!-- Track D: Right destination -->
+  <rect x="824" y="220" width="340" height="165" rx="12" fill="#1c160b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="844" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800" fill="#fbbf24">D · Translation (Joint Coven)</text>
+  <text x="844" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">D1 Untranslated CSCD + licence audit</text>
+  <text x="844" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">D2 Tool-glossed draft; Roy decides lines</text>
+  <text x="844" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">Minerva grammar · Lilith error-hunt</text>
+  <text x="844" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#fde68a">D3 Pilot: MN 118 ṭīkā sub-commentary</text>
+
+  <!-- Arrows showing how they feed each other -->
+  <!-- C -> A (vertical up) -->
+  <line x1="206" y1="310" x2="206" y2="290" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <!-- C -> B -->
+  <path d="M 376 355 L 403 355 L 403 240 L 430 240" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <!-- C -> D -->
+  <path d="M 376 400 L 796 400 L 796 340 L 824 340" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <!-- B -> A (study pages, splits, tutor) -->
+  <line x1="430" y1="200" x2="376" y2="200" stroke="#34d399" stroke-width="2" marker-end="url(#arrEm)"/>
+  <!-- B -> D (concordance, aligner, gloss) -->
+  <path d="M 770 215 L 797 215 L 797 275 L 824 275" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmb)"/>
+  <!-- A -> D (Roy readiness) -->
+  <path d="M 376 160 L 405 160 L 405 124 L 994 124 L 994 220" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmb)"/>
+  <text x="690" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#fde68a">Roy reads &amp; leads translation when ready</text>
+
+  <text x="600" y="494" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748b">Coven roles: Roy (translator) · Nemesis (engine/tutor/caretaker) · Galena (coords/imports) · Minerva (grammar/licences) · Lilith (attacks) · Serenity (docs/art) · Athena (surveys) · Samira (audits)</text>
+</svg>

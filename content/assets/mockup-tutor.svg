@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050511"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#050511"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="14" fill="none" stroke="#34d399" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="32" y="22" width="230" height="28" rx="6" fill="#0b1528" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="48" cy="36" r="4.5" fill="#34d399"/>
+  <text x="62" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.5">MOCK-UP 2 · TUTOR</text>
+  <text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Asking the Tutor: Cited Answer vs. Honest Refusal</text>
+  <text x="32" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#94a3b8">Every answer cites DPD and text lines; unknown forms get "not found", never a guess</text>
+  <rect x="32" y="130" width="660" height="278" rx="12" fill="#0b1528" stroke="#34d399" stroke-width="1.8"/>
+  <text x="52" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#34d399">Cited Tutor Answer</text>
+  <text x="52" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Roy: what is upaṭṭhitāssa?</text>
+  <text x="52" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">DPD splits it 4 ways: upaṭṭhita / -o / -ā / -aṃ + assa.</text>
+  <text x="52" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">In MN 118: “upaṭṭhitāssa tasmiṁ samaye sati hoti asammuṭṭhā”</text>
+  <text x="52" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a7f3d0">→ upaṭṭhitā (fem., agrees with sati) + assa</text>
+  <text x="52" y="304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#fde68a">Ambiguity: assa may be ayaṃ (“for him”) or atthi (grammar open).</text>
+  <rect x="52" y="328" width="620" height="58" rx="8" fill="#070d19" stroke="#334155" stroke-width="1"/>
+  <text x="68" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">Citations</text>
+  <text x="68" y="374" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">DPD v0.4.20261026 (upaṭṭhitāssa) · MN 118 (sati hoti asammuṭṭhā)</text>
+
+  <rect x="720" y="130" width="448" height="278" rx="12" fill="#1c0d14" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="740" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#fda4af">“Not Found” Refusal</text>
+  <text x="740" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Roy: what is atthapucchaka?</text>
+  <rect x="740" y="216" width="408" height="110" rx="8" fill="#0b080c" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="758" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#fda4af">Not found in DPD v0.4.20261026</text>
+  <text x="758" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">No headword, split, or corpus match.</text>
+  <text x="758" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">No guess offered (not-found rule).</text>
+  <text x="740" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">Check spelling or inspect surrounding</text>
+  <text x="740" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">verse/commentary line.</text>
+</svg>

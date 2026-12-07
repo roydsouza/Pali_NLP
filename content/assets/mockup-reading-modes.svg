@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050511"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#050511"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="460" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="460" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="456" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="32" y="22" width="230" height="28" rx="6" fill="#0b1528" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="48" cy="36" r="4.5" fill="#38bdf8"/>
+  <text x="62" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.5">MOCK-UP 1 · READING</text>
+  <text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">MN 118 Study: Three Reading Modes</text>
+  <text x="32" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#94a3b8">Same line (MN 118) shown at three levels of scaffolding</text>
+  <rect x="32" y="130" width="360" height="295" rx="12" fill="#0b1528" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="52" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#38bdf8">Mode 1 · Pāli only</text>
+  <text x="52" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Test yourself first</text>
+  <rect x="50" y="206" width="324" height="106" rx="8" fill="#070d19" stroke="#1e293b" stroke-width="1"/>
+  <text x="64" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">ekaṁ samayaṁ bhagavā</text>
+  <text x="64" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">sāvatthiyaṁ viharati…</text>
+  <text x="64" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748b">English &amp; Words hidden</text>
+  <text x="52" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">• Zero clutter on screen</text>
+  <text x="52" y="372" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">• Click any word to inspect</text>
+  <text x="52" y="398" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">• Expand English when ready</text>
+  <rect x="420" y="130" width="360" height="295" rx="12" fill="#071a15" stroke="#34d399" stroke-width="1.8"/>
+  <text x="440" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#34d399">Mode 2 · Pāli + hints</text>
+  <text x="440" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Hard words only (context reading)</text>
+  <rect x="438" y="206" width="324" height="72" rx="8" fill="#050e0c" stroke="#134e4a" stroke-width="1"/>
+  <text x="452" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">ekaṁ samayaṁ bhagavā</text>
+  <text x="452" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">sāvatthiyaṁ viharati…</text>
+  <rect x="438" y="290" width="324" height="114" rx="8" fill="#0b1528" stroke="#34d399" stroke-width="1"/>
+  <text x="452" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#a7f3d0">Words (hard only · illustrative)</text>
+  <text x="452" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#f8fafc">sāvatthiyaṁ · sāvatthī (fem loc sg)</text>
+  <text x="452" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">capital of Kosala · [concordance link]</text>
+  <text x="452" y="392" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#34d399">Single context-chosen parse</text>
+  <rect x="808" y="130" width="360" height="295" rx="12" fill="#130f26" stroke="#a855f7" stroke-width="1.6"/>
+  <text x="828" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#e9d5ff">Mode 3 · Full (today’s v0)</text>
+  <text x="828" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8">Pāli + English + all Words</text>
+  <rect x="826" y="206" width="324" height="72" rx="8" fill="#070d19" stroke="#334155" stroke-width="1"/>
+  <text x="840" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">ekaṁ samayaṁ bhagavā…</text>
+  <text x="840" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-style="italic" fill="#cbd5e1">At one time the Buddha was staying…</text>
+  <rect x="826" y="290" width="324" height="114" rx="8" fill="#070d19" stroke="#a855f7" stroke-width="1"/>
+  <text x="840" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#e9d5ff">Words (every word, up to 3 parses)</text>
+  <text x="840" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">ekaṁ | eka · card nt nom / (+8)</text>
+  <text x="840" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">samayaṁ | samaya · noun masc acc</text>
+  <text x="840" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#cbd5e1">bhagavā | bhagavant · masc nom</text>
+</svg>

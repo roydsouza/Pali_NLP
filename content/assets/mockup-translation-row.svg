@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050511"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#050511"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="430" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="426" rx="14" fill="none" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="32" y="22" width="230" height="28" rx="6" fill="#0b1528" stroke="#fbbf24" stroke-width="1.3"/>
+  <circle cx="48" cy="36" r="4.5" fill="#fbbf24"/>
+  <text x="62" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.5">MOCK-UP 4 · TRANSLATION</text>
+  <text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">Translation Page Row (MN 118 Ṭīkā Pilot)</text>
+  <text x="32" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#94a3b8">Illustrative — not real output · ṭīkā line | what it comments on | tools | Roy’s English + status</text>
+  <rect x="32" y="130" width="275" height="266" rx="12" fill="#0b1528" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="50" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#fbbf24">1. Ṭīkā line (Pāli)</text>
+  <line x1="48" y1="176" x2="291" y2="176" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="50" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">[Placeholder Pāli — not live CSCD]</text>
+  <text x="50" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“ānāpānassatīti ādinā tattha</text>
+  <text x="50" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">tattha vibhāgo veditabbo.”</text>
+  <text x="50" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Word glosses:</text>
+  <text x="50" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• vibhāgo: noun masc nom sg</text>
+  <text x="50" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">  (explanation, division)</text>
+  <text x="50" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• veditabbo: grd (to be known)</text>
+  <rect x="322" y="130" width="285" height="266" rx="12" fill="#0b1528" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="340" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#38bdf8">2. What it comments on</text>
+  <line x1="338" y1="176" x2="591" y2="176" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="340" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Commentary (MN-a):</text>
+  <text x="340" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“Tattha ānāpānassatīti…”</text>
+  <text x="340" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Root sutta (MN 118):</text>
+  <text x="340" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“Idha, bhikkhave, bhikkhu…”</text>
+  <text x="340" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Sujato English:</text>
+  <text x="340" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“Here, mendicants, a mendicant…”</text>
+  <rect x="622" y="130" width="275" height="266" rx="12" fill="#0b1528" stroke="#a855f7" stroke-width="1.6"/>
+  <text x="640" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#a855f7">3. Tools &amp; Parallels</text>
+  <line x1="638" y1="176" x2="881" y2="176" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="640" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Concordance hits:</text>
+  <text x="640" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• Vism VIII.145 (same phrase,</text>
+  <text x="640" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">  Ñāṇamoli English available)</text>
+  <text x="640" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• DN-a 22 (parallel gloss)</text>
+  <text x="640" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Tool-glossed draft:</text>
+  <text x="640" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“Here, the division in each case</text>
+  <text x="640" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">should be understood…”</text>
+  <rect x="912" y="130" width="256" height="266" rx="12" fill="#0b1528" stroke="#34d399" stroke-width="1.6"/>
+  <text x="930" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#34d399">4. Roy’s English</text>
+  <line x1="928" y1="176" x2="1152" y2="176" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="930" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">“In each section here, the</text>
+  <text x="930" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">analytical breakdown should</text>
+  <text x="930" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">be understood in detail.”</text>
+  <text x="930" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">Checks:</text>
+  <text x="930" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• Minerva: grammar OK</text>
+  <text x="930" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" fill="#cbd5e1">• Lilith: no error found</text>
+  <text x="930" y="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#34d399">Status: [ checked ]</text>
+</svg>
